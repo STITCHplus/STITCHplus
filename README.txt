@@ -1,3 +1,8 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/STITCHplus>
 ===
 
 Here are some of the deliverables for the STITCHplus project.
